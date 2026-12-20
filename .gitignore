@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OAuth & local secrets (NEVER commit)
+client_secret*.json
+token.json
+credentials.json
+
+# Temp downloads
+tmp/
+*.mp4

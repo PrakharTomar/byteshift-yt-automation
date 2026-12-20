@@ -1,0 +1,110 @@
+{
+  "week_id": "2026-W52",
+  "videos": [
+    {
+      "day": "Monday",
+      "filename": "w2-mon-linda-short.mp4",
+      "title": "Why 85% of Smart People Fail This Simple Logic Puzzle",
+      "description": "Read Linda's profile carefully: 31, outspoken, philosophy major, passionate about social justice. Which is more likely\u2014that she is a bank teller, or a bank teller AND a feminist?\n\nAbout 85% of people get tricked by the Conjunction Fallacy (Tversky & Kahneman, 1983). Because every feminist bank teller is already a bank teller, adding a second condition can only shrink the probability.\n\n#psychology #cognitivebias #logicpuzzle #decisionmaking #shorts",
+      "tags": [
+        "psychology",
+        "cognitive bias",
+        "logic puzzle",
+        "linda problem",
+        "shorts"
+      ],
+      "pinned_comment": "Be honest \u2014 did you pick A or B?",
+      "publish_at_utc": "2026-12-21T12:30:00Z"
+    },
+    {
+      "day": "Tuesday",
+      "filename": "w2-tue-73855-short.mp4",
+      "title": "The 7-38-55% Body Language Rule Doesn't Mean What You Think",
+      "description": "You've probably heard that communication is 7% words, 38% tone, and 55% body language. That famous ratio is widely misquoted.\n\nAlbert Mehrabian's 1967 experiments only tested single spoken words expressing feelings when tone and facial expression conflicted.\n\n#psychology #mythbusting #communication #bodylanguage #shorts",
+      "tags": [
+        "psychology",
+        "mythbusting",
+        "communication",
+        "body language",
+        "shorts"
+      ],
+      "pinned_comment": "Have you ever been taught the 7-38-55% rule in school or work? YES or NO?",
+      "publish_at_utc": "2026-12-22T12:30:00Z"
+    },
+    {
+      "day": "Wednesday",
+      "filename": "w2-wed-braess-short.mp4",
+      "title": "Why Adding a Shortcut Can Make Traffic 15 Minutes Worse",
+      "description": "If 4,000 drivers split evenly across two 65-minute routes and engineers build a fast shortcut linking them, commute times should drop\u2014right?\n\nIn Braess's Paradox (1968), adding that shortcut shifts every driver onto the same choke points until everyone takes 80 minutes instead of 65.\n\n#paradox #traffic #engineering #urbanplanning #shorts",
+      "tags": [
+        "paradox",
+        "braess paradox",
+        "traffic",
+        "engineering",
+        "shorts"
+      ],
+      "pinned_comment": "Did you expect the shortcut to save time or make traffic worse?",
+      "publish_at_utc": "2026-12-23T12:30:00Z"
+    },
+    {
+      "day": "Thursday",
+      "filename": "w2-thu-birthday-short.mp4",
+      "title": "How Many People Do You Need for a 50% Shared Birthday?",
+      "description": "With 365 days in a year, most people guess you need around 180 people in a room before two of them share a birthday. The real number is only 23 (50.7% chance).\n\nThe trick is pairs, not people: 23 individuals create 253 unique pairs to match.\n\n#math #probability #paradox #mindblown #shorts",
+      "tags": [
+        "math",
+        "probability",
+        "birthday paradox",
+        "mindblown",
+        "shorts"
+      ],
+      "pinned_comment": "What number did you guess before the reveal?",
+      "publish_at_utc": "2026-12-24T12:30:00Z"
+    },
+    {
+      "day": "Friday",
+      "filename": "w2-fri-powerpose-short.mp4",
+      "title": "Did the Famous Power Pose Study Actually Hold Up?",
+      "description": "The viral 2010 power pose study (42 participants) claimed holding a dominant posture for two minutes raised testosterone and lowered cortisol.\n\nWhen researchers ran a larger replication (Ranehill et al., 2015) with 200 participants, they found zero significant effect on hormones or risk-taking.\n\n#psychology #replicationcrisis #science #powerpose #shorts",
+      "tags": [
+        "psychology",
+        "replication crisis",
+        "power pose",
+        "science",
+        "shorts"
+      ],
+      "pinned_comment": "Have you ever tried power posing before an interview or presentation?",
+      "publish_at_utc": "2026-12-25T12:30:00Z"
+    },
+    {
+      "day": "Saturday",
+      "filename": "w2-sat-creditcard-short.mp4",
+      "title": "Why Paying by Card Makes You Bid Double in an Auction",
+      "description": "In a real MIT auction for sold-out Boston Celtics tickets (Prelec & Simester, 2001), identical seats went up for grabs\u2014some bidders paid in cash, others by credit card.\n\nCredit card bidders offered up to 100% more than cash bidders due to reduced pain of paying.\n\n#behavioraleconomics #money #psychology #spending #shorts",
+      "tags": [
+        "behavioral economics",
+        "money",
+        "psychology",
+        "credit card",
+        "shorts"
+      ],
+      "pinned_comment": "Do you spend noticeably less when you carry cash? YES or NO?",
+      "publish_at_utc": "2026-12-26T12:30:00Z"
+    },
+    {
+      "day": "Sunday",
+      "filename": "w2-sun-gorilla-short.mp4",
+      "title": "Why Half of Viewers Miss a Gorilla Walking Right Past Them",
+      "description": "In Simons and Chabris's 1999 selective attention experiment, viewers counted basketball passes by the white-shirted team. Across the study, 46% missed the unexpected event\u2014and over half missed the gorilla walking right through the frame.\n\n#psychology #attention #opticalillusion #brain #shorts",
+      "tags": [
+        "psychology",
+        "selective attention",
+        "invisible gorilla",
+        "optical illusion",
+        "shorts"
+      ],
+      "pinned_comment": "Did you spot the gorilla on the first try? YES or NO?",
+      "publish_at_utc": "2026-12-27T12:30:00Z"
+    }
+  ]
+}

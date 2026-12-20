@@ -1,0 +1,62 @@
+name: ByteShift Weekly YouTube Scheduler
+
+on:
+  schedule:
+    # Runs at 02:00 UTC (07:30 AM IST) every Sunday & Monday:
+    # - Sunday: picks up the fresh 6:00 AM IST batch from Drive and schedules Mon-Fri (5 videos = 8,000 quota units)
+    # - Monday: schedules the remaining Sat-Sun (2 videos = 3,200 quota units)
+    - cron: "0 2 * * 0,1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (validate Drive files & manifest without uploading to YouTube)"
+        required: false
+        default: false
+        type: boolean
+      max_uploads:
+        description: "Max uploads for this run (keep <= 5 to stay under 10,000 daily YouTube quota)"
+        required: false
+        default: "5"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  schedule-batch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Upload and schedule weekly Shorts from Google Drive
+        env:
+          GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          MAX_UPLOADS_PER_RUN: ${{ github.event.inputs.max_uploads || '5' }}
+        run: python scripts/upload_weekly_batch.py
+
+      - name: Commit updated upload state
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "byteshift-bot"
+          git config user.email "byteshift-bot@users.noreply.github.com"
+          git add data/uploaded_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: record scheduled ByteShift Shorts batch"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
