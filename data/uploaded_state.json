@@ -1,4 +1,40 @@
 {
   "schema_version": 1,
-  "uploaded": {}
+  "uploaded": {
+    "2026-W52:w2-mon-linda-short.mp4": {
+      "video_id": "RRBzviHZG1M",
+      "title": "Why 85% of Smart People Fail This Simple Logic Puzzle",
+      "publish_at_utc": "2026-12-21T14:45:37Z",
+      "uploaded_at_utc": "2026-12-21T14:30:39Z",
+      "studio_url": "https://studio.youtube.com/video/RRBzviHZG1M/edit"
+    },
+    "2026-W52:w2-tue-73855-short.mp4": {
+      "video_id": "LpYo1KsHUzg",
+      "title": "The 7-38-55% Body Language Rule Doesn't Mean What You Think",
+      "publish_at_utc": "2026-12-22T12:30:00Z",
+      "uploaded_at_utc": "2026-12-21T14:30:42Z",
+      "studio_url": "https://studio.youtube.com/video/LpYo1KsHUzg/edit"
+    },
+    "2026-W52:w2-wed-braess-short.mp4": {
+      "video_id": "PKikAkgobQQ",
+      "title": "Why Adding a Shortcut Can Make Traffic 15 Minutes Worse",
+      "publish_at_utc": "2026-12-23T12:30:00Z",
+      "uploaded_at_utc": "2026-12-21T14:30:45Z",
+      "studio_url": "https://studio.youtube.com/video/PKikAkgobQQ/edit"
+    },
+    "2026-W52:w2-thu-birthday-short.mp4": {
+      "video_id": "qe5p1XhJ-W4",
+      "title": "How Many People Do You Need for a 50% Shared Birthday?",
+      "publish_at_utc": "2026-12-24T12:30:00Z",
+      "uploaded_at_utc": "2026-12-21T14:30:48Z",
+      "studio_url": "https://studio.youtube.com/video/qe5p1XhJ-W4/edit"
+    },
+    "2026-W52:w2-fri-powerpose-short.mp4": {
+      "video_id": "XANDFph_29c",
+      "title": "Did the Famous Power Pose Study Actually Hold Up?",
+      "publish_at_utc": "2026-12-25T12:30:00Z",
+      "uploaded_at_utc": "2026-12-21T14:30:51Z",
+      "studio_url": "https://studio.youtube.com/video/XANDFph_29c/edit"
+    }
+  }
 }
