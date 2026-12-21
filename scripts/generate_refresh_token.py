@@ -1,10 +1,9 @@
 """One-time local OAuth helper for ByteShift Media GitHub Actions.
 
-Usage:
-  1. Download OAuth 2.0 Desktop Client JSON from Google Cloud Console
-     and save it as `client_secret.json` in this repo root.
-  2. Run: python scripts/generate_refresh_token.py
-  3. Copy the printed secrets into GitHub -> Settings -> Secrets -> Actions.
+Includes scopes for:
+- Google Drive (read queue + write weekly_analytics.json)
+- YouTube Data API (upload & schedule Shorts + read video titles)
+- YouTube Analytics API (pull weekly channel & per-video performance)
 """
 
 from __future__ import annotations
@@ -17,8 +16,10 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 
 SCOPES = [
     "https://www.googleapis.com/auth/drive.readonly",
+    "https://www.googleapis.com/auth/drive",
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -40,9 +41,9 @@ def main() -> int:
     cfg = raw.get("installed") or raw.get("web") or {}
 
     print("\n=== Copy these into GitHub -> Settings -> Secrets -> Actions ===\n")
-    print(f"YT_CLIENT_ID         = {cfg.get('client_id', '')}")
-    print(f"YT_CLIENT_SECRET     = {cfg.get('client_secret', '')}")
-    print(f"GOOGLE_REFRESH_TOKEN = {creds.refresh_token}")
+    print(f"YT_CLIENT_ID           = {cfg.get('client_id', '')}")
+    print(f"YT_CLIENT_SECRET       = {cfg.get('client_secret', '')}")
+    print(f"GOOGLE_REFRESH_TOKEN   = {creds.refresh_token}")
     print(f"GDRIVE_QUEUE_FOLDER_ID = 11hp0lKAwJ_pbDccGamhNywNXvzTV5e0J")
     print("\n=================================================================\n")
 

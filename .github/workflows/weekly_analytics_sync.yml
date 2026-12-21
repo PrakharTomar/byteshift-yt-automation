@@ -1,0 +1,32 @@
+name: ByteShift Weekly Analytics Sync
+
+on:
+  schedule:
+    # Runs every Saturday 23:30 UTC = Sunday 05:00 AM IST
+    # (1 hour before Gemini's 06:00 AM IST weekly Shorts batch runs)
+    - cron: "30 23 * * 6"
+  workflow_dispatch: {}
+
+jobs:
+  sync-analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch YouTube Analytics and upload to ByteShift-Queue Drive folder
+        env:
+          GDRIVE_QUEUE_FOLDER_ID: ${{ secrets.GDRIVE_QUEUE_FOLDER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: python scripts/fetch_weekly_analytics.py
