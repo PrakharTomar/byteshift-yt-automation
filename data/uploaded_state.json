@@ -49,6 +49,41 @@
       "publish_at_utc": "2026-12-27T12:30:00Z",
       "uploaded_at_utc": "2026-12-21T14:44:50Z",
       "studio_url": "https://studio.youtube.com/video/vJyvXe832n0/edit"
+    },
+    "2026-W53:w3-mon-taxicab-short.mp4": {
+      "video_id": "xYmkToHV3Yc",
+      "title": "Why an 80% Accurate Witness Is Only Right 41% of the Time",
+      "publish_at_utc": "2026-12-28T12:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:20Z",
+      "studio_url": "https://studio.youtube.com/video/xYmkToHV3Yc/edit"
+    },
+    "2026-W53:w3-tue-leftright-short.mp4": {
+      "video_id": "9GJwvok5LXE",
+      "title": "What 1,011 Brain Scans Proved About Left-Brain vs Right-Brain",
+      "publish_at_utc": "2026-12-29T12:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:22Z",
+      "studio_url": "https://studio.youtube.com/video/9GJwvok5LXE/edit"
+    },
+    "2026-W53:w3-wed-simpson-short.mp4": {
+      "video_id": "Zb6wbS1anHE",
+      "title": "How UC Berkeley's Admissions Data Completely Flipped",
+      "publish_at_utc": "2026-12-30T12:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:24Z",
+      "studio_url": "https://studio.youtube.com/video/Zb6wbS1anHE/edit"
+    },
+    "2026-W53:w3-thu-falsepos-short.mp4": {
+      "video_id": "lKgstbECEvQ",
+      "title": "Why a 99% Accurate Test Can Be Wrong 91% of the Time",
+      "publish_at_utc": "2026-12-31T12:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:25Z",
+      "studio_url": "https://studio.youtube.com/video/lKgstbECEvQ/edit"
+    },
+    "2026-W53:w3-fri-egodepletion-short.mp4": {
+      "video_id": "ox25_oq0oyM",
+      "title": "Why the 23-Lab Test Broke the Willpower Battery Myth",
+      "publish_at_utc": "2027-01-01T12:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:27Z",
+      "studio_url": "https://studio.youtube.com/video/ox25_oq0oyM/edit"
     }
   }
 }
